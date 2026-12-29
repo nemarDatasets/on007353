@@ -18,5 +18,8 @@
     },
     "StimulusPresentation": {
         "Software": "Psychophysics Toolbox-3 in MATLAB 2016 (MathWorks, USA)"
+    },
+    "stim_id": {
+        "Description": "Clip shown at this 'video on' event: its file name without '.mp4', i.e. stim_id in stimuli/stimuli.tsv, whose stim_file column gives the path under stimuli/; n/a on other rows. n/a also where derivatives/detailed_events gives a class and YouTube id that more than one clip has (same video cut at several start times). Derived from derivatives/detailed_events of this dataset only, see README section 'Stimuli'."
     }
 }
